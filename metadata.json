@@ -1,0 +1,6 @@
+{
+  "name": "Setu Consultancy",
+  "description": "Bridging Business Challenges with SAP & Enterprise Solutions. End-to-end S/4HANA implementation, ECC support, ABAP integration, and managed AMS consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
